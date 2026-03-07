@@ -1,20 +1,21 @@
 package it.prova.models;
 
+import java.time.LocalDate;
 import java.util.Date;
 
 public class Abbonato {
 
-    private long id;
+    private Long id;
     private String nome;
     private String cognome;
     private int importoMensile;
-    private Date dataDiNascita;
-    private Date dataStipula;
-    private Date dataCessazione;
+    private LocalDate dataDiNascita;
+    private LocalDate dataStipula;
+    private LocalDate dataCessazione;
 
     public Abbonato(){}
 
-    public Abbonato(long id, String nome, String cognome, int importoMensile, Date dataDiNascita, Date dataStipula, Date dataCessazione) {
+    public Abbonato(long id, String nome, String cognome, int importoMensile, LocalDate dataDiNascita, LocalDate dataStipula, LocalDate dataCessazione) {
         this.id = id;
         this.nome = nome;
         this.cognome = cognome;
@@ -24,7 +25,7 @@ public class Abbonato {
         this.dataCessazione = dataCessazione;
     }
 
-    public long getId() {
+    public Long getId() {
         return id;
     }
 
@@ -56,27 +57,27 @@ public class Abbonato {
         this.importoMensile = importoMensile;
     }
 
-    public Date getDataDiNascita() {
+    public LocalDate getDataDiNascita() {
         return dataDiNascita;
     }
 
-    public void setDataDiNascita(Date dataDiNascita) {
+    public void setDataDiNascita(LocalDate dataDiNascita) {
         this.dataDiNascita = dataDiNascita;
     }
 
-    public Date getDataStipula() {
+    public LocalDate getDataStipula() {
         return dataStipula;
     }
 
-    public void setDataStipula(Date dataStipula) {
+    public void setDataStipula(LocalDate dataStipula) {
         this.dataStipula = dataStipula;
     }
 
-    public Date getDataCessazione() {
+    public LocalDate getDataCessazione() {
         return dataCessazione;
     }
 
-    public void setDataCessazione(Date dataCessazione) {
+    public void setDataCessazione(LocalDate dataCessazione) {
         this.dataCessazione = dataCessazione;
     }
 
